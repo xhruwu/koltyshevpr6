@@ -60,6 +60,28 @@
     border-radius: 6px;
     overflow: hidden;
     animation: fadeUp .5s ease both;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .main-layout {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .matches-aside {
+    flex-shrink: 0;
+    width: 210px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    animation: fadeUp .5s ease .1s both;
+  }
+  .matches-aside img {
+    width: 100%;
+    display: block;
   }
 
   @keyframes fadeUp {
@@ -205,6 +227,7 @@
     <span>Faceit</span>
   </div>
 
+  <div class="main-layout">
   <div class="profile-card">
     <div class="banner">
       <div class="avatar-wrap">
@@ -241,10 +264,15 @@
       <div class="meta-row">
         <span><b>297</b> матчей сыграно</span>
         <span><b>56%</b> общий винрейт</span>
-        <span><b>17 / 15 / 5</b> K/D/A avg</span>
+        <span><b>AVG now: 17</b></span>
       </div>
     </div>
+  </div><!-- /profile-card -->
+
+  <div class="matches-aside">
+    <img src="img/faceit_matches.jpg" alt="Match history">
   </div>
-</div>
+
+  </div><!-- /main-layout -->
 </body>
 </html>
